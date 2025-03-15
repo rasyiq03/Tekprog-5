@@ -1,0 +1,12 @@
+{
+    "workbench.colorTheme": "Material Theme High Contrast",
+    "editor.fontFamily": "Fira Code",
+    "editor.fontLigatures": true,
+    "editor.fontSize": 14,
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "editor.wordWrap": "on",
+    "files.autoSave": "onFocusChange",
+    "files.autoSaveDelay": 1000,
+    "workbench.iconTheme": "vscode-icons"
+}
